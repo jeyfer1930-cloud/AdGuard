@@ -1,0 +1,9 @@
+@@||netflix.com^$important
+@@||nflxvideo.net^$important
+@@||nflximg.net^$important
+@@||nflxso.net^$important
+
+@@||logs.netflix.com^$important
+@@||nrdp.logs.netflix.com^$important
+@@||ichnaea.netflix.com^$important
+@@||customerevents.netflix.com^$important
